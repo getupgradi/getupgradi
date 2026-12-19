@@ -17,6 +17,7 @@
 | Skill | What it does | بالدارجة |
 |---|---|---|
 | [**Freelance Account Guard**](https://github.com/getupgradi/freelance-account-guard) | Checks your Fiverr/Upwork messages before you send them, so your account doesn't get banned. | كتشوف الميساج قبل ما تصيفطو، باش ما يتبلوكاش ليك الكونط |
+| [**Darija Humanizer**](https://github.com/getupgradi/darija-humanizer) | Makes AI-written Moroccan Darija sound like a real Moroccan wrote it. | كتخلي الدارجة ديال AI تبان بحال إلا كتبها مغربي |
 
 More skills are on the way. Every skill is free and open source (MIT).
 
