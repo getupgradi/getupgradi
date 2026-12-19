@@ -1,6 +1,6 @@
 <div align="center">
 
-# Upgradi
+![Upgradi](banner.png)
 
 **Claude skills for freelancers and creators, in English and Moroccan Darija.**
 
