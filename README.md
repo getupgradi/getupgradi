@@ -18,6 +18,8 @@
 |---|---|---|
 | [**Freelance Account Guard**](https://github.com/getupgradi/freelance-account-guard) | Checks your Fiverr/Upwork messages before you send them, so your account doesn't get banned. | كتشوف الميساج قبل ما تصيفطو، باش ما يتبلوكاش ليك الكونط |
 | [**Darija Humanizer**](https://github.com/getupgradi/darija-humanizer) | Makes AI-written Moroccan Darija sound like a real Moroccan wrote it. | كتخلي الدارجة ديال AI تبان بحال إلا كتبها مغربي |
+| [**Swipe Test**](https://github.com/getupgradi/swipe-test) | Five simulated viewers watch your reel script and show you where they swipe away, before you post. | 5 ديال المتفرجين كيشوفو السكريبت ديالك ويقولو ليك فين غادي يدوزو الفيديو |
+| [**Reel Studio**](https://github.com/getupgradi/reel-studio) | Turns a script into a finished vertical video (MP4), with Claude Code on your computer. | كتعطيها السكريبت وكتخرج ليك ريل واجد MP4، بـ Claude Code فالPC |
 
 More skills are on the way. Every skill is free and open source (MIT).
 
@@ -26,6 +28,8 @@ More skills are on the way. Every skill is free and open source (MIT).
 1. Open the skill's page and download it as ZIP.
 2. In Claude: **Settings › Capabilities › Skills › Upload**.
 3. Ask Claude in your own words. The skill runs by itself.
+
+Reel Studio needs Claude Code: put its `reel-studio` folder in `.claude/skills` instead of uploading it.
 
 <div dir="rtl">
 
