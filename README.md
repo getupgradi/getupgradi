@@ -21,6 +21,7 @@
 | [**Swipe Test**](https://github.com/getupgradi/swipe-test) | Five simulated viewers watch your reel script and show you where they swipe away, before you post. | 5 ديال المتفرجين كيشوفو السكريبت ديالك ويقولو ليك فين غادي يدوزو الفيديو |
 | [**Reel Studio**](https://github.com/getupgradi/reel-studio) | Turns a script into a finished vertical video (MP4), with Claude Code on your computer. | كتعطيها السكريبت وكتخرج ليك ريل واجد MP4، بـ Claude Code فالPC |
 | [**Portfolio Studio**](https://github.com/getupgradi/portfolio-studio) | Turns a CV into a one-page website that shows your projects, for students looking for an internship. | كتعطيها السيفي وكتعطيك سيت فيه البروجيات ديالك، للي كيقلب على ستاج |
+| [**First Client**](https://github.com/getupgradi/first-client) | Turns a local shop's details into a demo website to show the owner, plus the message to send. | كتعطيها معلومات شي محل وكتصاوب ليه سيت توريه لمولاه، ومعاه الميساج |
 
 More skills are on the way. Every skill is free and open source (MIT).
 
